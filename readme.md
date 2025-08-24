@@ -1,4 +1,4 @@
-![ThinkLock](./public/pv-thinklock.png)
+![ThinkLock](./client_side/public/pv-thinklock.png)
 
 ### ThinkLock (A LMS Website)
 
